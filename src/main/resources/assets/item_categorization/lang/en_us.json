@@ -1,0 +1,10 @@
+{
+  "text.item_categorization.config.title": "Item Categorization Config",
+  "text.item_categorization.config.option.enabled": "Enable Mod",
+  "text.item_categorization.config.option.categories": "Item Categories",
+  "text.item_categorization.config.category.general": "General",
+  "text.item_categorization.config.category.colors": "Category Colors",
+  "text.item_categorization.config.category.assignments": "Item Assignments",
+  "text.item_categorization.config.option.preset": "Use preset",
+  "tooltip.item_categorization.category": "Category: "
+}

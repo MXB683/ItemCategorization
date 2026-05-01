@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "item_categorization",
+  "version": "${version}",
+
+  "name": "Item Categorization",
+  "description": "A mod to help categorize items by a user-set metric.",
+  "authors": [],
+  "contact": {},
+
+  "license": "GPL-3.0",
+  "icon": "assets/item_categorization/icon.png",
+
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.mxb683.item_categorization.client.ItemCategorizationClient"],
+    "main": ["net.mxb683.item_categorization.ItemCategorization"],
+    "modmenu": ["net.mxb683.item_categorization.client.ModMenuIntegration"]
+  },
+
+  "mixins": [
+    "item_categorization.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
